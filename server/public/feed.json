@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-10T19:02:12.083Z",
+  "generatedAt": "2026-12-11T09:44:28.386Z",
   "items": [
+    {
+      "id": "news-dropstore-pokemon-tcg-valentines-box-australia-0",
+      "name": "Pokémon TCG Valentine&apos;s Box in Australia: Release Date, What&apos;s Inside and How to Pre-Order",
+      "releaseDate": "2027-01-15",
+      "kind": "restock",
+      "source": "news",
+      "region": "AU",
+      "url": "https://dropstore.com.au/blogs/news/pokemon-tcg-valentines-box-australia",
+      "notes": "Auto-extracted from a news article — verify before relying on it."
+    },
     {
       "id": "news-dropstore-pokemon-30th-celebration-australia-release-waves-0",
       "name": "Pokemon 30th Celebration release dates in Australia: Mew, Mewtwo and the UPCs",
