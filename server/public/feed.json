@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:44:28.386Z",
+  "generatedAt": "2026-12-12T02:57:54.297Z",
   "items": [
     {
       "id": "news-dropstore-pokemon-tcg-valentines-box-australia-0",
@@ -9,26 +9,6 @@
       "source": "news",
       "region": "AU",
       "url": "https://dropstore.com.au/blogs/news/pokemon-tcg-valentines-box-australia",
-      "notes": "Auto-extracted from a news article — verify before relying on it."
-    },
-    {
-      "id": "news-dropstore-pokemon-30th-celebration-australia-release-waves-0",
-      "name": "Pokemon 30th Celebration release dates in Australia: Mew, Mewtwo and the UPCs",
-      "releaseDate": "2026-11-20",
-      "kind": "release",
-      "source": "news",
-      "region": "AU",
-      "url": "https://dropstore.com.au/blogs/news/pokemon-30th-celebration-australia-release-waves",
-      "notes": "Auto-extracted from a news article — verify before relying on it."
-    },
-    {
-      "id": "news-dropstore-pokemon-one-piece-tcg-events-and-community-guide-for-melbour-0",
-      "name": "Pokemon &amp; One Piece TCG Events and Community Guide for Melbourne 2026",
-      "releaseDate": "2026-11-20",
-      "kind": "restock",
-      "source": "news",
-      "region": "AU",
-      "url": "https://dropstore.com.au/blogs/news/pokemon-one-piece-tcg-events-and-community-guide-for-melbourne-2026",
       "notes": "Auto-extracted from a news article — verify before relying on it."
     }
   ]
